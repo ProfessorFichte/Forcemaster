@@ -3,6 +3,12 @@
 All notable changes to Forcemaster are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [3.2.2+1.21.1]
+
+### Fixed
+
+- The Arcane Fuse spell effect no longer shows the purple/black missing texture
+
 ## [3.2.1+1.21.1]
 
 ### Added
